@@ -65,3 +65,14 @@ describe('Die Prüfung findet Fehler wirklich', () => {
     expect(errors.join()).toMatch(/Akkordname/)
   })
 })
+
+describe('Legende', () => {
+  it('der Legenden-Tab ist gültig und jeder Takt hat die richtige Länge', async () => {
+    const { LEGEND_TEX } = await import('../player/legendTex')
+    const score = importer.ScoreLoader.loadAlphaTex(LEGEND_TEX)
+    for (const bar of score.tracks[0].staves[0].bars) {
+      const total = bar.voices[0].beats.reduce((s, b) => s + b.playbackDuration, 0)
+      expect(total).toBe(score.masterBars[bar.index].calculateDuration())
+    }
+  })
+})

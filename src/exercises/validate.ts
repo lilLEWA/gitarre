@@ -1,4 +1,4 @@
-import type { Score } from '@coderline/alphatab'
+import type { model } from '@coderline/alphatab'
 import { chordPcs, parseChord, parseFingering } from '../theory/chords'
 import { type FretPos, mod12 } from '../theory/notes'
 import { playabilityProblems } from '../theory/playability'
@@ -13,7 +13,7 @@ const tabString = (alphaTabString: number) => 7 - alphaTabString
  * `score` ist das von alphaTab eingelesene Ergebnis – also genau das, was angezeigt und gespielt wird.
  * Gibt eine Liste lesbarer Fehler zurück (leer = alles in Ordnung).
  */
-export function validateExercise(ex: Exercise, score: Score, fretCount = 20): string[] {
+export function validateExercise(ex: Exercise, score: model.Score, fretCount = 20): string[] {
   const errors: string[] = []
   const staff = score.tracks[0].staves[0]
   const scalePcs = new Set(scaleTones(ex.key.root, ex.key.scale).map((t) => t.pc))

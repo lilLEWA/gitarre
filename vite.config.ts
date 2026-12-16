@@ -17,7 +17,7 @@ export default defineConfig({
     alphaTab(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.svg', 'apple-touch-icon.png', 'font/*', 'soundfont/sonivox.sf2'],
+      includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
       manifest: {
         name: 'Saitenwerk – Gitarre üben',
         short_name: 'Saitenwerk',
@@ -36,7 +36,7 @@ export default defineConfig({
       workbox: {
         // Soundfont (~1,3 MB) und alphaTab (~2 MB) müssen offline verfügbar sein.
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
-        globPatterns: ['**/*.{js,mjs,css,html,svg,png,woff,woff2,otf,sf2}'],
+        globPatterns: ['**/*.{js,mjs,css,html,svg,png,woff2,sf2}'],
         globIgnores: ['**/font/Bravura.svg', '**/font/Bravura.eot', '**/soundfont/sonivox.sf3'],
       },
     }),
