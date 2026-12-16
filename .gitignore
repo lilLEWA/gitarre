@@ -1,0 +1,49 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Von alphaTab beim Bauen kopiert (nicht von Hand ändern)
+public/font/
+public/soundfont/
+
+# Eigene Dateien bleiben auf dem Gerät und kommen NIE ins Repository
+*.gp
+*.gp3
+*.gp4
+*.gp5
+*.gpx
+*.mp3
+*.m4a
+*.wav
+*.flac
+*.ogg
+*.webm
+*.aac
+eigene/
+aufnahmen/
+backup*.json
+saitenwerk-backup*.json
+
+# Persönlicher Auftrag bleibt lokal (Repository ist öffentlich)
+PROMPT_Gitarren-App.md
