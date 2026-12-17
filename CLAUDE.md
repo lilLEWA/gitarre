@@ -56,7 +56,8 @@ Veröffentlicht als statische Seite auf GitHub Pages (Workflow `.github/workflow
 - Griffbrett: Tonleitern, Akkorde/Arpeggien, Tonnamen/Intervalle, Formen für Grundton/Akkordton/Tonleiterton/Blue Note, Lagen.
 - 10 geprüfte Übungen (2 pro Lernpfad), Selbsteinschätzung, bestes Tempo, Übungszeit.
 - Mikrofontest (Einzeltöne), Einstellungen, Backup, PWA offline.
-- Offen: Veröffentlichung auf GitHub Pages und Installation auf dem iPhone.
+- Veröffentlicht: https://lillewa.github.io/gitarre/ (Repo lilLEWA/gitarre, öffentlich). Offen: Installation/Test auf dem iPhone.
+- Commits nur mit der GitHub-noreply-Adresse (in diesem Repo per `git config user.email` gesetzt), nie mit der privaten Mail.
 
 Nächste Phasen: 2 Freestyle A (Backing Tracks, Akkordanzeige, Aufgaben, Aufnahme) · 3 Freestyle B (eigene Lieder,
 Verlangsamen, Tonartsuche) · 4 Lernpfade & Tagesübung · 5 Mikrofon (Stimmgerät, Einzelton-Feedback, Bending-Trainer, Latenz).
